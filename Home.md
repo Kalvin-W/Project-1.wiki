@@ -1,4 +1,4 @@
-.### **Automated ELK Stack Deployment**
+**Automated ELK Stack Deployment**
 
 The files in this repository were used to configure the network depicted below.
 
@@ -18,7 +18,7 @@ This document contains the following details:
 * How to Use the Ansible Build
 
 
-### Description of the Topology
+## Description of the Topology
 
 
 The main purpose of this network is to expose a load-balanced and monitored instance of DVWA, the D*mn Vulnerable Web Application.
@@ -88,10 +88,9 @@ ELk-Server
 Elk
 Linux (Ubuntu 18.04)
 
-****
 
 
-###********Access Policies
+## **Access Policies
   
 The machines on the internal network are not exposed to the public Internet.
 Only the JumpBox machine can accept connections from the Internet. Access to this machine is only allowed from the following IP addresses:
@@ -142,7 +141,7 @@ Ansible was used to automate configuration of the ELK machine. No configuration 
 
 The main advantages of automating configuration through Ansible is the ease of use and an extremely easy learning curve. Through the use of Playbooks you are able to configure multiple Machines through the use of a single command after initial configuration.
 
-The playbook implements the following tasks:
+## **The playbook implements the following tasks**:
 
 Create a New VM (should be named something simple "Elk-Server") Keep note of the Private IP (10.1.0.4) and the Public IP (0.0.0.0) you will need the Private IP to SSH into the VM and the Public IP to connect to the Kibana Portal (HTTP Site) to view all Metrics/Syslogs.
 Download and Configure the "elk-docker" container "In the hosts.conf you will need to add a new group [elkservers] and the Private IP (10.1.0.4) to the group. Then you need to create a new ansible-playbook (elk.yml) that will download, install, configures the "Elk-Server" to map the following ports [5601], and starts the container.
@@ -162,7 +161,7 @@ Copy the filebeat.yml and metricbeat.yml file to the /etc/ansible/roles/files/ d
 Update the configuration files to include the Private IP of the Elk-Server to the ElasticSearch and Kibana sections of the configuration file.
 
 
-Create a new ansible-playbook filebeat-playbook.yml in the /etc/ansible/roles/ directory that will install, drop in the filebeat.yml and metricbeat.yml files from the /etc/ansible/roles/files/ directory, uodate the configuration files, and start the service for both Filebeat and Metricbeat.
+Create a new ansible-playbook filebeat-playbook.yml in the /etc/ansible/roles/ directory that will install, drop in the filebeat.yml and metricbeat.yml files from the /etc/ansible/roles/files/ directory, update the configuration files, and start the service for both Filebeat and Metricbeat.
 
 
 Run the playbook, and navigate to ELk-Server to check that the installation worked as expected. [docker ps]
@@ -179,9 +178,9 @@ Which file do you update to make Ansible run the playbook on a specific machine?
 Which URL do you navigate to in order to check that the ELK server is running? The URL to use to verify the Elk-Server is running is the Public IP (0.0.0.0:5601)
 
 
-The commands needed to run the Ansible configuration for the Elk-Server are:
+**### The commands needed to run the Ansible configuration for the Elk-Server are**:
 
-ssh RedAdmin@JumpBox(PrivateIP)
+ssh azadmin@JumpBox(PrivateIP)
 sudo docker container list -a (locate your ansible container)
 sudo docker start container (name of the container)
 sudo docker attach container (name of the container)
