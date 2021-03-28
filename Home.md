@@ -44,7 +44,7 @@ What does Metricbeat record?
 Metricbeat records metric and statistical data from the operating system and from services running on the server.
 
 
-The configuration details of each machine may be found below.
+The configuration details of each machine may be found below:
 
 
 
@@ -91,7 +91,7 @@ Linux (Ubuntu 18.04)
 ****
 
 
-<h3>Access Policies
+###********Access Policies
   
 The machines on the internal network are not exposed to the public Internet.
 Only the JumpBox machine can accept connections from the Internet. Access to this machine is only allowed from the following IP addresses:
@@ -136,7 +136,7 @@ No
 10.1.0.4 & Personal IP
 
 
-<h3>Elk Configuration
+<h2>**Elk Configuration**
   
 Ansible was used to automate configuration of the ELK machine. No configuration was performed manually, which is advantageous because...
 
@@ -150,7 +150,7 @@ Launch and expose the container "After installing and starting the new container
 Create new Inbound Security Rules to allow Ports: 5601, 22, 80, 443"The Inbound Security Rules should allow access from your Personal Network"
 Open a new browser and type in the [Public IP:5601] to access the Kibana Portal Site.
 
-<h2>Using the Playbook
+<h2>**Using the Playbook**
 
 In order to use the playbook, you will need to have an Ansible control node already configured. Assuming you have such a control node provisioned:
 SSH into the control node and follow the steps below:
